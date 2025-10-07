@@ -20,19 +20,19 @@
               },
               "oaIDtoOpenChat": {
                 "type": "string",
-                "description": "ID của OA được mở chat khi người dùng nhấn vào nút Liên hệ"
+                "description": "3901216746361733632"
               },
               "logoUrl": {
                 "type": "string",
-                "description": "Đường dẫn đến logo của cửa hàng"
+                "description": "https://drive.google.com/file/d/1NyiINvBNHKLvxQahXYi7GaScnPrYQqpd/view?usp=sharing"
               },
               "shopName": {
                 "type": "string",
-                "description": "Tên cửa hàng"
+                "description": "DATO - SHOP"
               },
               "shopAddress": {
                 "type": "string",
-                "description": "Địa chỉ cửa hàng"
+                "description": "Lô B6 Cụm Công nghiệp và Dịch vụ 24/4, Khối 9, Xã Đăk Tô, Tỉnh Quảng Ngãi, Việt Nam"
               }
             },
             "required": ["name"]
